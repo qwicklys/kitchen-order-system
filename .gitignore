@@ -1,0 +1,11 @@
+# Игнорирование __pycache__/, *.pyc, .env .
+_pycache__/
+*.рус
+.env
+# Игнорирование всех log-файлов, кроме docs/release_notes.log .
+*.log
+!docs/release_notes.log
+#Игнорирование в папке docs, кроме docs/ТЗ_v1.md
+docs/*
+!docs/ТЗ_v1.md
+!docs/release_notes.log
